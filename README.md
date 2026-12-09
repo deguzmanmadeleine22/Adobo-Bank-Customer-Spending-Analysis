@@ -1,6 +1,6 @@
 # Customer Spending Analysis
 
-Analyses Adobo Bank's credit card transactions from 2020 and 2021 to understand why customer spending dropped in 2021.
+Analyses Adobo Bank's (not an actual bank) credit card transactions from 2020 and 2021 to understand why customer spending dropped in 2021.
 
 ### What the code does
 
