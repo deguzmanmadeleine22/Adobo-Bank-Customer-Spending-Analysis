@@ -5,7 +5,7 @@ Analyses Adobo Bank's (not an actual bank) credit card transactions from 2020 an
 ### What the code does
 
 ### 1. Prepares the data
-- Loads the cleaned transaction data from `data/cc_clean.csv`
+- Loads the cleaned transaction data from `Adobo Bank Data/cc_clean.csv`
 - Converts `trans_datetime` to a date format and extracts the **year** and **month**
 - Sets the months in calendar order so charts run January to December
 - Groups each transaction by **urbanisation level** based on city population:
